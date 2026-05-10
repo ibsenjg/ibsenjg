@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ibsenjg.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ibsenjg.github.io-7c8cff?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://ibsenjg.github.io/-ibsenjg.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ibsenjg.github.io-7c8cff?style=for-the-badge&logo=githubpages&logoColor=white"></a>
   <a href="https://linkedin.com/in/ibsenjg"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ibsenjg-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:ibsenjg@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ibsenjg%40gmail.com-d97757?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
